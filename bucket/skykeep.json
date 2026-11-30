@@ -1,5 +1,5 @@
 {
-    "version": "0.1.46",
+    "version": "0.1.47",
     "description": "Your iCloud on your PC: Notes, Reminders, Calendar, Contacts, Drive and Photos in one app. Not affiliated with Apple.",
     "homepage": "https://github.com/YashwanthKamireddi/Skykeep",
     "license": "GPL-3.0-only",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/YashwanthKamireddi/Skykeep/releases/download/v0.1.46/Skykeep_0.1.46_x64-setup.exe#/dl.7z",
-            "hash": "0b1ed87a54dc2c766ff069088e998996992deaed4acf93d914b19d688416a768"
+            "url": "https://github.com/YashwanthKamireddi/Skykeep/releases/download/v0.1.47/Skykeep_0.1.47_x64-setup.exe#/dl.7z",
+            "hash": "233588c12097774a3406c56e4d6ca40b208715d44d3eca898cf458381ef75958"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninstall*\" -Force -Recurse -ErrorAction Ignore",
