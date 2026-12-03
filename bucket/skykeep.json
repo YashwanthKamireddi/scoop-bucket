@@ -1,5 +1,5 @@
 {
-    "version": "0.1.57",
+    "version": "0.1.58",
     "description": "iCloud Notes, Reminders, Calendar, Contacts, Drive and Photos as real Windows apps, in sync with your iPhone. Works offline.",
     "homepage": "https://github.com/YashwanthKamireddi/Skykeep",
     "license": "GPL-3.0-only",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/YashwanthKamireddi/Skykeep/releases/download/v0.1.57/Skykeep_0.1.57_x64-setup.exe#/dl.7z",
-            "hash": "d9ff918c26349ac3a91d2f81ac9bbccf9947e2bbb1ec9a45702bd5ee26998f23"
+            "url": "https://github.com/YashwanthKamireddi/Skykeep/releases/download/v0.1.58/Skykeep_0.1.58_x64-setup.exe#/dl.7z",
+            "hash": "6ff321d0c1d4c8176bf28f449a9adca77f140eede057dddc5aedd746f8e13dbe"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninstall*\" -Force -Recurse -ErrorAction Ignore",
